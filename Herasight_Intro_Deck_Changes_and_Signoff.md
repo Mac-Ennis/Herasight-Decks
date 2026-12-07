@@ -64,7 +64,7 @@ No Herasight claims document was available for this conversion. Every claim belo
 | 40 | How Herasight PGT-A compares | Comparison table | 52 (top) | "~1,000x more depth" replaced with approved ~400x wording in notes; "Extra fee" changed to "Not always included" | Pending |
 | 41 | PGT-Assure: with parental DNA | Comparison table | 52 (bottom) | Split out of slide 52 | Pending |
 | 42 | PGT-M | Divider | 53 | Lead uses approved wording | Approved |
-| 43 | PGT-M: two ways to test | Cards | 54 | "Per-embryo pricing" and "Test creation fee + per-embryo fee" removed | Pending (see questions 1 and 2) |
+| 43 | PGT-M compared with conventional | Herasight vs others | 54 | Rebuilt per Mat (Dec 7): Herasight PGT-M 2 to 3 weeks vs conventional PGT-M at other labs 4 to 10 weeks. "Conventional" is now the others column, so "requires test optimization" no longer clashes with "No traditional setup phase needed". Fee lines removed. | Approved (2 to 3 weeks); Pending (4 to 10 weeks for others) |
 | 44 | Close | Close | 55 | Book a call, QR, contacts, legal line verbatim | Approved |
 
 ## Removed
@@ -90,18 +90,22 @@ No Herasight claims document was available for this conversion. Every claim belo
 | Embryo simulator (500 virtual embryos) | 35 | CSO |
 | PGT-P comparison table, including "Requires rebiopsy" for others | 37 | Mat |
 | PGT-A comparison table and PGT-Assure table | 40–41 | Lab director |
-| Conventional PGT-M 4 to 6 weeks and "requires test optimization" | 43 | Lab director |
+| Conventional PGT-M at other labs takes 4 to 10 weeks (Mat, Dec 7; needs a source for the footnote) | 43 | Mat |
 | Cover lead and PGT-P divider lead (new wording) | 1, 36 | Mat |
 
 ## Open questions for Mat
 
-1. **PGT-M turnaround (slide 43):** the source deck gives 4 to 6 weeks for conventional PGT-M. The approved wording uses 4 to 6 weeks only for "packages that include PGT-P". Which is right?
-2. **Conventional PGT-M "requires test optimization" (slide 43):** this sits next to the approved "No traditional setup phase needed" on the PGT-M divider. Keep both, or reword the conventional option?
-3. **"Peer-reviewed" (old 48 title):** the deck cites its key papers as preprints (Moore et al., 2025; ImputePGT-A). I dropped "peer-reviewed". OK?
-4. **Example risks 0.3% / 10.4% / 6.7% (slide 7):** what do these numbers refer to, and is there a source?
-5. **Risk-reduction chart (slide 18):** needs a source line for the footer (internal analysis, a paper, or a preprint?).
-6. **"Billing to the clinic or the patient" (slide 30):** it isn't a price, but it touches billing. Keep it?
-7. **Dominant disorder figures (slide 34):** prevalence and risk numbers have no source on the original slide. Add one?
-8. **Old 43 speaker notes:** they were a copy of the polygenicity notes. I wrote new notes from the slide content. Check them.
-9. **"The second piece is biobank access" (old 16 notes):** the notes mention "bad IQ tests (UKB example)". I kept this in the speaker notes. Keep it?
-10. **Sources on old 13:** the original footnotes were bare URLs (CDC, sciencedirect S1472648321004272, USAFacts). The footer now names them briefly. Confirm the RBMO 2021 citation.
+### Answered Dec 7
+
+1. **PGT-M turnaround (slide 43):** conventional PGT-M takes 4 to 10 weeks at other labs; Herasight takes 2 to 3 weeks. Slide 43 rebuilt as a Herasight vs conventional comparison.
+2. **"Requires test optimization":** reworded. It now describes the conventional approach at other labs.
+3. **"Peer-reviewed":** removal approved.
+4. **Sources for slide 18 (risk reduction) and slide 34 (dominant disorders):** Mat will add them later.
+5. **New speaker notes for old slide 43 (now slide 33):** accepted.
+
+### Still open
+
+6. **Example risks 0.3% / 10.4% / 6.7% (slide 7):** what do these numbers refer to, and is there a source?
+7. **"Billing to the clinic or the patient" (slide 30):** it isn't a price, but it touches billing. Keep it?
+8. **"Bad IQ tests (UKB example)" in the slide 15 notes:** keep it in the speaker notes?
+9. **Sources on old 13:** confirm the RBMO 2021 citation in the slide 13 footer.
