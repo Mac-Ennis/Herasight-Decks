@@ -28,7 +28,7 @@ No Herasight claims document was available for this conversion. Every claim belo
 | 4 | The lab team | Cards with headshots | 4 | Bios cut to one line, full bios in notes | Pending (bios, employer names) |
 | 5 | Our lab in North Carolina | Photos + ticks | 5 | Restyled | Pending |
 | 6 | What is PGT-P? | Divider | 6 | Restyled | n/a |
-| 7 | How PGT-P fits into the landscape | Cards | 7 | Chromosome icons dropped; example risks 0.3%, 10.4%, 6.7% moved into the PGT-P card | Pending (see question 4) |
+| 7 | How PGT-P fits into the landscape | Cards | 7 | Chromosome icons dropped; risks 0.3%, 10.4%, 6.7% moved into the PGT-P card and labelled "Illustrative" (no source, Mat, Dec 7) | Approved as illustrative |
 | 8 | Breast cancer: beyond BRCA1/2 | Two panels | 8 | Rebuilt as two stat panels; sources in footer | Pending |
 | 9 | Heritability | Bar chart | 9 | List rebuilt as a navy bar chart; sources in footer | Pending |
 | 10 | Polygenicity | Two panels | 10 | Chromosome illustration replaced with monogenic/polygenic panels | Pending |
@@ -103,9 +103,9 @@ No Herasight claims document was available for this conversion. Every claim belo
 4. **Sources for slide 18 (risk reduction) and slide 34 (dominant disorders):** Mat will add them later.
 5. **New speaker notes for old slide 43 (now slide 33):** accepted.
 
-### Still open
+6. **Example risks on slide 7:** no source exists. The card now says "Illustrative risks", and the notes say the numbers are not from a real case.
+7. **"Billing to the clinic or the patient" (slide 30):** keep.
+8. **"Bad IQ tests (UKB example)" in the slide 15 notes:** keep.
+9. **RBMO 2021 citation on slide 13:** confirmed.
 
-6. **Example risks 0.3% / 10.4% / 6.7% (slide 7):** what do these numbers refer to, and is there a source?
-7. **"Billing to the clinic or the patient" (slide 30):** it isn't a price, but it touches billing. Keep it?
-8. **"Bad IQ tests (UKB example)" in the slide 15 notes:** keep it in the speaker notes?
-9. **Sources on old 13:** confirm the RBMO 2021 citation in the slide 13 footer.
+No questions are open. The claims marked Pending above still need sign-off, and the sources for slides 18, 34 and 43 still need to be added.
