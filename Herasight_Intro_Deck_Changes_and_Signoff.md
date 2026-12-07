@@ -2,9 +2,9 @@
 
 - **Deck:** Herasight Introduction to Advanced Genetic Testing
 - **Link:** https://claude.ai/artifact/H9XTWf3FhpYgs29rEF6qY2
-- **Source:** [To present] Herasight Intro Deck_Aug 2026_FINAL (2).pptx (55 slides)
+- **Source:** [To present] Herasight Intro Deck_Aug 2026_FINAL (2).pptx (55 slides); slides 38 to 54 from Herasight_PGT-A_and_PGT-M_Clinic_Deck_v1.pptx (19 slides)
 - **Date:** Dec 7, 2026
-- **Slides:** 44
+- **Slides:** 55
 - **Style:** Herasight deck style guide (PER2-183 reference deck)
 
 No Herasight claims document was available for this conversion. Every claim below that isn't approved wording from the style guide is marked **Pending** until Mat, the CSO or the lab director signs it off.
@@ -59,19 +59,31 @@ No Herasight claims document was available for this conversion. Every claim belo
 | 35 | What parental WGS unlocks | Two panels | 46 | Restyled | Pending (6 to 8 weeks, embryo simulator, NeuroRisk wording) |
 | 36 | PGT-P | Divider | 47 | Restyled | Pending (lead line) |
 | 37 | How Herasight PGT-P compares | Comparison table | 48 | Title "scientifically validated and peer-reviewed" dropped; "Unvalidated/unpublished disease and traits" row dropped | Pending |
-| 38 | PGT-A | Divider | 50 | Lead uses approved "~400x more sequencing data than standard PGT-A" | Approved |
-| 39 | What's included | Check cards | 51 | "No additional test optimization fee" removed; "Wolf-Hershorn" spelling fixed in notes | Pending |
-| 40 | How Herasight PGT-A compares | Comparison table | 52 (top) | "~1,000x more depth" replaced with approved ~400x wording in notes; "Extra fee" changed to "Not always included" | Pending |
-| 41 | PGT-Assure: with parental DNA | Comparison table | 52 (bottom) | Split out of slide 52 | Pending |
-| 42 | PGT-M | Divider | 53 | Lead uses approved wording | Approved |
-| 43 | PGT-M compared with conventional | Herasight vs others | 54 | Rebuilt per Mat (Dec 7): Herasight PGT-M 2 to 3 weeks vs conventional PGT-M at other labs 4 to 10 weeks. "Conventional" is now the others column, so "requires test optimization" no longer clashes with "No traditional setup phase needed". Fee lines removed. | Approved (2 to 3 weeks); Pending (4 to 10 weeks for others) |
-| 44 | Close | Close | 55 | Book a call, QR, contacts, legal line verbatim | Approved |
+| 38 | Three tests, one biopsy | Three cards | Clinic v1, 2 | Replaces the intro deck's old PGT-A and PGT-M slides (old 38 to 43) | As clinic v1 |
+| 39 | Monogenic testing, without the wait | Divider | Clinic v1, 3 | Footer relabelled "Our offerings · PGT-M" | As clinic v1 |
+| 40 | Test setup before the cycle | Herasight vs others | Clinic v1, 4 | "[Pending sign-off]" tag removed from notes; orphan fixed | Pending (see below) |
+| 41 | No chasing relatives. No discarded embryos. | Two dark cards | Clinic v1, 5 | Unchanged | As clinic v1 |
+| 42 | From genetic report to results | Six steps | Clinic v1, 6 | "[Pending sign-off]" tag removed from notes | As clinic v1 |
+| 43 | Accuracy and limits | Stat and card | Clinic v1, 7 | Unchanged | As clinic v1 |
+| 44 | More than counting chromosomes | Divider | Clinic v1, 8 | Unchanged | As clinic v1 |
+| 45 | Included at no extra cost | Check cards | Clinic v1, 9 | Footnote raised from 20px to 24px; "Comprehensive, on every embryo" shortened to "On every embryo" (orphan) | As clinic v1 |
+| 46 | What it detects | Three panels | Clinic v1, 10 | Empty stray text box removed; orphan fixed | As clinic v1 |
+| 47 | The starting point for more testing | Tree | Clinic v1, 11 | Footnote "† Additional fee and parental DNA required." changed to "† Requires parental DNA." and the fee removed from notes (no-fees rule) | As clinic v1 |
+| 48 | How often do your patients ask about autism? | Divider | Clinic v1, 12 | Unchanged | As clinic v1 |
+| 49 | One score per embryo | Scan, weigh, score | Clinic v1, 13 | Unchanged | As clinic v1 |
+| 50 | What one variant can mean for a family | Paired bars | Clinic v1, 14 | Footnote raised from 19px to 24px | As clinic v1 |
+| 51 | One broken gene, higher odds | Bars and stat | Clinic v1, 15 | Footnote raised from 19px to 24px | As clinic v1 |
+| 52 | From counseling to results | Four steps | Clinic v1, 16 | Unchanged | As clinic v1 |
+| 53 | Getting started | Divider | Clinic v1, 17 | Footer "Working with Herasight" | As clinic v1 |
+| 54 | Getting your clinic set up | Five steps | Clinic v1, 18 | Unchanged | As clinic v1 |
+| 55 | Close | Close | 55 | Kept the intro deck's close (clinic v1 close dropped as a duplicate). Book a call, QR, contacts, legal line verbatim | Approved |
 
 ## Removed
 
 - Old 49: duplicate of old 20 (predictor list).
 - All fee and pricing lines: per-embryo pricing, test creation fee, "Extra fee", "No additional test optimization fee".
 - Placeholder text on old 3.
+- Dec 7, clinic deck integration: the intro deck's own PGT-A and PGT-M slides (PGT-A divider, What's included, How Herasight PGT-A compares, PGT-Assure, PGT-M divider, PGT-M compared with conventional) were replaced by clinic v1 slides 2 to 18. Clinic v1's cover and close were not used.
 
 ## Pending claims and sign-off
 
@@ -89,8 +101,7 @@ No Herasight claims document was available for this conversion. Every claim belo
 | Parental sequencing takes 6 to 8 weeks | 35 | Lab director |
 | Embryo simulator (500 virtual embryos) | 35 | CSO |
 | PGT-P comparison table, including "Requires rebiopsy" for others | 37 | Mat |
-| PGT-A comparison table and PGT-Assure table | 40–41 | Lab director |
-| Conventional PGT-M at other labs takes 4 to 10 weeks (Mat, Dec 7; needs a source for the footnote) | 43 | Mat |
+| Test setup at other labs takes 3 to 10 weeks, typically (clinic v1 wording; Mat said Dec 7 that conventional PGT-M takes 4 to 10 weeks end to end at other labs, so check the two figures sit together) | 40 | Mat |
 | Cover lead and PGT-P divider lead (new wording) | 1, 36 | Mat |
 
 ## Open questions for Mat
@@ -108,4 +119,10 @@ No Herasight claims document was available for this conversion. Every claim belo
 8. **"Bad IQ tests (UKB example)" in the slide 15 notes:** keep.
 9. **RBMO 2021 citation on slide 13:** confirmed.
 
-No questions are open. The claims marked Pending above still need sign-off, and the sources for slides 18, 34 and 43 still need to be added.
+### Clinic deck integration (Dec 7)
+
+- Slides 38 to 54 carry the claim status they had in the clinic v1 deck. Nothing new was added.
+- Overlap: slide 35 (what parental WGS unlocks) already mentions NeuroRisk, and slide 38 introduces it again with PGT-A and PGT-M. Both are kept; trim one if the run feels repetitive.
+- The old slide 43 comparison (2 to 3 weeks vs 4 to 10 weeks) is gone. The 2 to 3 weeks figure now appears on slides 39 and 42.
+
+No questions are open. The claims marked Pending above still need sign-off, and the sources for slides 18 and 34 still need to be added.
