@@ -84,9 +84,9 @@ p { font-size: 28px; line-height: 1.4; text-wrap: pretty; }
 .cmp td { padding: 12px 24px; }
 .cmp td.us { background: #202B38; color: #FBFCFD; font-weight: 600; }
 .cmp td.them { background: #E6EAEB; color: #202B38; }
-.pgrid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 32px; }
-.pcat { display: flex; flex-direction: column; gap: 12px; background: #F5F8F9; padding: 32px; border-top: 3px solid #3F6FA8; }
-.pcat .plist { font-size: 26px; line-height: 1.45; }
+.pgrid { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 20px 32px; }
+.pcat { display: flex; flex-direction: column; gap: 6px; background: #F5F8F9; padding: 18px 28px 20px; border-top: 3px solid #3F6FA8; }
+.pcat .plist { font-size: 26px; line-height: 1.3; }
 .check { width: 72px; height: 72px; border-radius: 50%; background: #3F6FA8; display: flex; align-items: center; justify-content: center; }
 .checklabel { font-family: 'EB Garamond', Georgia, serif; font-size: 52px; line-height: 1.05; }
 

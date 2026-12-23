@@ -126,3 +126,26 @@ No Herasight claims document was available for this conversion. Every claim belo
 - The old slide 43 comparison (2 to 3 weeks vs 4 to 10 weeks) is gone. The 2 to 3 weeks figure now appears on slides 39 and 42.
 
 No questions are open. The claims marked Pending above still need sign-off, and the sources for slides 18 and 34 still need to be added.
+
+## v2 restyle (23 December 2026)
+
+Deck: https://claude.ai/artifact/H9XTWf3FhpYgs29rEF6qY2
+
+What changed (design only; slide order, wording, pictures and speaker notes are as they were):
+
+- Cover rebuilt in the v2 layout: ring motif, italic accent on "Advanced Genetic Testing", clinic logo tile, "Prepared for Collab Fertility · 12/01/2026" in the footer row.
+- The seven numbered section dividers take the v2 layout with a large numeral. The four "Our offerings" dividers (carrier screening, PGT-P, PGT-A, PGT-M) take the same layout without a numeral.
+- Every content slide takes the v2 header (two-tone rule) and footer (section name and page number).
+- Deck stylesheet replaced with the v2 stylesheet; the deck's own extra styles are kept after it.
+- Predictor grid tightened so both predictor slides clear the footer.
+- `workintro` had no speaker notes; one line was added.
+
+Not changed, for Mat to decide:
+
+| Item | Where | Status |
+|---|---|---|
+| Fee wording ("Extra fee", "Per-embryo pricing", "Test creation fee + per-embryo fee", "test optimization fee") | pgta, pgtaincluded, pgtmvalue | Pending: house rule is no fees on slides |
+| Gene count reads 2,794 on some slides and 2,974 on another | journey, carriervs, wgsunlocks, carrierdiff | Pending: confirm the right number |
+| Hyphen ranges ("2-3 weeks", "10-15%", "25-80 years") and en dashes | several | Pending |
+| Body text under 24px | impute, journey | Pending |
+| Date on the cover | cover | Kept as edited |
