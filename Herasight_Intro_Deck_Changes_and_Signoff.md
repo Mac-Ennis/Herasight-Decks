@@ -144,8 +144,18 @@ Not changed, for Mat to decide:
 
 | Item | Where | Status |
 |---|---|---|
-| Fee wording ("Extra fee", "Per-embryo pricing", "Test creation fee + per-embryo fee", "test optimization fee") | pgta, pgtaincluded, pgtmvalue | Pending: house rule is no fees on slides |
 | Gene count reads 2,794 on some slides and 2,974 on another | journey, carriervs, wgsunlocks, carrierdiff | Pending: confirm the right number |
 | Hyphen ranges ("2-3 weeks", "10-15%", "25-80 years") and en dashes | several | Pending |
 | Body text under 24px | impute, journey | Pending |
 | Date on the cover | cover | Kept as edited |
+
+### Fee wording removed (23 December 2026)
+
+| Slide | Before | After |
+|---|---|---|
+| pgta | "Extra fee" in the Others column (PGT-SR, microdel/dup disease panel) | "Not included" |
+| pgtaincluded | "No additional “test optimization fee”. Just best-in-class resolution (>4 Mb)." | "No separate test optimization. Just best-in-class resolution (>4 Mb)." |
+| pgtmvalue | Bullet "Per-embryo pricing" | Removed |
+| pgtmvalue | Bullet "Test creation fee + per-embryo fee" | Removed |
+
+Pending for Mat: "Not included" for other labs' PGT-SR and microdeletion panel is a reword of "Extra fee"; confirm it is accurate. Speaker notes still say PGT-A extras come "at no extra cost" (approved clinic deck wording).
