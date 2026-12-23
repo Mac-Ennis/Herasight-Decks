@@ -1,0 +1,151 @@
+{
+ "title": "PGT-M: no setup phase, how a case runs, accuracy and limits",
+ "label": "PGT-M",
+ "slides": [
+  {
+   "id": "pgtm",
+   "type": "section",
+   "label": "PGT-M",
+   "title": "Monogenic testing, *without the wait*",
+   "lead": "No traditional setup phase. Patients can start their cycle at case acceptance.",
+   "notes": "Most PGT-M labs build a custom test before the cycle, and that typically takes 3 to 10 weeks. We don't need that setup step. Patients can start their cycle at case acceptance, and PGT-M results come back in 2 to 3 weeks from receipt of samples and documentation. Packages that include PGT-P take 4 to 6 weeks.",
+   "pending": [
+    {
+     "claim": "Conventional PGT-M setup takes 3 to 10 weeks (Mat has also quoted 4 to 10 weeks)",
+     "signoff": "Mat"
+    }
+   ],
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "setup",
+   "type": "versus",
+   "eyebrow": "Herasight PGT-M compared",
+   "title": "Test setup before the cycle",
+   "us": {
+    "big": "None"
+   },
+   "them": {
+    "label": "Others†",
+    "text": "3 to 10 weeks, typically"
+   },
+   "why": {
+    "eyebrow": "Why there's no setup",
+    "main": "We read the whole genome of the parents and embryos, so there is no family-specific test to build first.",
+    "sub": "No waiting on probe development. No test optimization step to schedule."
+   },
+   "needs": {
+    "eyebrow": "What we need to start",
+    "items": [
+     {
+      "h": "Documentation",
+      "body": "The TRF and the family's mutation report."
+     },
+     {
+      "h": "Parental samples",
+      "body": "Saliva or blood from both parents. We send the kits."
+     },
+     {
+      "h": "Trophectoderm biopsies",
+      "body": "Embryo biopsy samples, shipped with the biopsy worksheet."
+     }
+    ]
+   },
+   "foot": "† Others reflects common conventional PGT-M workflows, which vary by laboratory.",
+   "notes": "Most PGT-M labs build or optimize a custom test for each family before the patient can start a cycle. Published timelines put that at typically 3 to 10 weeks. With Herasight there is no traditional setup phase: no waiting on probe development, and no test optimization step for your team to schedule. The reason is that we read the whole genome of the parents and the embryos, so there is no family-specific test to build first. To start, we need three things. First, the TRF and the family's mutation report. Cases are typically accepted within 24 to 48 hours of receiving both, and patients can start their cycle at case acceptance. Second, saliva or blood samples from both biological parents; we ship kits directly to each person. Rarely, a sample from another relative may be needed due to limited reference data for some ancestry groups or mixed ancestry. Third, the trophectoderm biopsies from the embryology team, shipped with the completed biopsy worksheet. Don't name competitors unless the clinic brings them up.",
+   "pending": [
+    {
+     "claim": "Others: 3 to 10 weeks, typically (Mat has also quoted 4 to 10 weeks)",
+     "signoff": "Mat"
+    }
+   ],
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)",
+   "dense": true
+  },
+  {
+   "id": "nofamily",
+   "type": "panels",
+   "title": "No chasing relatives. No discarded embryos.",
+   "panels": [
+    {
+     "eyebrow": "Family samples",
+     "text": "Both biological parents.\nNo waiting on other relatives.",
+     "sub": "Rarely, another relative's sample may be needed due to limited reference data."
+    },
+    {
+     "eyebrow": "Embryos",
+     "text": "Never need discarded embryos.",
+     "sub": "Some labs need extra embryos to set up the test, which in some cases may require another IVF cycle."
+    }
+   ],
+   "notes": "This is the biggest practical difference for patients. In most cases we don't need DNA from other relatives, so there is no chasing down grandparents, siblings or an affected child. We need both biological parents. Rarely, a sample from another relative may be needed due to limited reference data for some ancestry groups or mixed ancestry. Patients can also keep their IVF and genetic testing private from the wider family if they prefer. On embryos: some labs need extra embryos to set up the test, which in some cases may require another IVF cycle. Herasight does not need extra or discarded embryos for your test.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "steps",
+   "type": "steps",
+   "eyebrow": "How a PGT-M case runs",
+   "title": "From genetic report to results",
+   "steps": [
+    {
+     "name": "Case review",
+     "who": "Your team, then Herasight",
+     "detail": "Send the TRF and mutation report. Typically accepted within 24 to 48 hours of receiving both."
+    },
+    {
+     "name": "Cycle start",
+     "who": "Your team",
+     "detail": "Patients can start their cycle at case acceptance."
+    },
+    {
+     "name": "Parent samples",
+     "who": "Herasight",
+     "detail": "We collect consent and samples from both parents."
+    },
+    {
+     "name": "Biopsy and ship",
+     "who": "Embryology",
+     "detail": "Biopsy, complete the worksheet, ship to Herasight."
+    },
+    {
+     "name": "Results",
+     "who": "Herasight",
+     "detail": "2 to 3 weeks from receipt of samples and documentation."
+    },
+    {
+     "name": "GC consult",
+     "who": "Herasight genetic counselor",
+     "detail": "Our genetic counselor goes over the results with the patient."
+    }
+   ],
+   "foot": "Complex reports can take longer to accept. Packages that include PGT-P take 4 to 6 weeks.",
+   "notes": "Walk the six steps and say who does what. The clinic sends the TRF and the family's mutation report. Cases are typically accepted within 24 to 48 hours of receiving the TRF and the mutation report. It can take longer if the genetic report or gene change is complex, or if we need more information from the clinic. Patients can start their cycle at case acceptance. We handle consent and the parent samples. The embryology team biopsies and ships. PGT-M results come back in 2 to 3 weeks from receipt of samples and documentation. Packages that include PGT-P take 4 to 6 weeks. Then a Herasight genetic counselor goes over the results with the patient.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "pgtmfacts",
+   "type": "stats",
+   "title": "Accuracy and limits",
+   "stats": [
+    {
+     "big": "99.86 to 99.96%",
+     "label": "PGT-M accuracy"
+    }
+   ],
+   "side": {
+    "eyebrow": "Limits",
+    "lines": [
+     "Covers only the accepted target variant(s).",
+     "Offer prenatal confirmation (CVS or amniocentesis)."
+    ]
+   },
+   "notes": "PGT-M accuracy is 99.86 to 99.96%. Results cover only the accepted target variant or variants, and prenatal diagnostic confirmation, CVS or amniocentesis, should still be offered after PGT-M.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}

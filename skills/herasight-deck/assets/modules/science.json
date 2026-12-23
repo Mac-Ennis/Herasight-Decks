@@ -1,0 +1,288 @@
+{
+ "title": "PGT-P science slides, borrowed from the live intro deck (images are copied from that deck)",
+ "label": "PGT-P",
+ "css": "science/deck.css",
+ "source_artifact": "82c2f046-1521-4da8-b527-e3a2b18eefcf",
+ "blobs": [
+  "0146eba97cdc81e41041ee221d837524",
+  "0204382b48a707acab48406364d6b574",
+  "0e2638b1bb6d9e563e248e68446a9651",
+  "102229c8f83f0653c8ccf66193c89d3a",
+  "11e9f807ed2583239305f404b869db0e",
+  "15c175f09ce88012dbb4a813aea32221",
+  "182ac7d9ad3a5dc0cae4b92405ed01cc",
+  "1dc3956bb603b6dc24e4402b3e064b17",
+  "1efd4d9bb827f11828ba663c419a68d3",
+  "1f7c7a5da1cbd0b3ea056851d46991e3",
+  "21d562b142ea81fc7f003a761d306291",
+  "24eb177a5c36afd2a1d8e1df76f5347a",
+  "291e691953e9ac20e442ce94fc72455b",
+  "29327bdc5bd4c83720f169eada55e931",
+  "2f9ef286f305f9685e0d2d34fda39bc8",
+  "37c2819748b9bd9e9886bcd6beefa877",
+  "3977da1828e707693e8b4624935d3c72",
+  "3a151b43ef7d5763691a734f7bce1e60",
+  "3d651b0b4580fa9e601f1e28ab76f726",
+  "3e717274c79cb262bd7c9c4a97bdaa89",
+  "46203b2ce53ed78ec3bb99a297e7ea64",
+  "465d585f86c744f896d13dacd0c7c3ce",
+  "46dcee16c891535cbdac09baa62cc904",
+  "4df8b6a8f580af83fdad8adde9dc1af2",
+  "52463fe2cc69a2ab566cb58a75f03584",
+  "564458682c39ed5d197314d158b32266",
+  "572e2f33cd0e49b17927787a3d6e0042",
+  "5828c2d7bbe41a3e6e0a185139e96c77",
+  "61c4bec920b1f97c214af637fc7b8055",
+  "72c985498f5dd6be71766ac18d11d782",
+  "76dbefb866dae5544f23eafb29308928",
+  "7bda0f05ab1347a59e74c38bf6c4e41c",
+  "7e97eb2eefc817b75955bdbee48ade19",
+  "80e0fd5b90b2335bba94b2c25fbab5af",
+  "85cfcb4667cda6f9a3b3881b9feefd9a",
+  "86e7954cae9173a5002460fe12a5b1c0",
+  "90f9b201621eddbfe7cbd47f4e31c986",
+  "910838bea339cc3eb03d92b75d8b9e66",
+  "91f6c1411c3a1460ee31d0eca694a57d",
+  "957206ecc680c967973848924657de28",
+  "9a5c81e8e57bfd6c761c8b657329a6e5",
+  "9b976a95ae575c2f2d2ab4db5923ee35",
+  "9e46ac496e17d39bf0344da4eb03404b",
+  "a2f6271032df463c5365c9d104b6a09f",
+  "a50ff8627bdcdcdfafe431363e79151e",
+  "af36ba3f2f73af589a459606dc4f9583",
+  "b10b14d9138dacb88fa53f85b938438b",
+  "c2beb67c0b47149ddee860b5e1924c5f",
+  "c629765aa3fc43171f89b3bfc78cf43b",
+  "c62d6c68b3869f99b76bdc6abb827eab",
+  "c9a9894a871cef9911ad476e7b0a1113",
+  "d11a98d82607df3288ea8fcb7d5343d0",
+  "d18c15b3a10480bfd1a203b71a0ab2e0",
+  "d299b3e346a8db1325e6a8acbe5c689a",
+  "e18fa500352d9c6ac69043d4bfe6b9e5",
+  "e460efd0507e187e52e44e882e568841",
+  "e8646482cd04a0d3ca22b88f6b37d6db",
+  "eab83b4f8abda079ad2319dc8a0c3760",
+  "ec873c68667792937a1906d5669f8c3d",
+  "f027306735c043db7c3a39c91d3bc8cd",
+  "f07e1adce8190e6603ff0241ea06336e",
+  "fb19eb0034ddcdacfcbca79ca5ddce55"
+ ],
+ "slides": [
+  {
+   "id": "landscape",
+   "type": "raw",
+   "file": "science/landscape.html",
+   "title": "How PGT-P fits into the landscape",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "brca",
+   "type": "raw",
+   "file": "science/brca.html",
+   "title": "Breast cancer: beyond BRCA1/2",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "polygenicity",
+   "type": "raw",
+   "file": "science/polygenicity.html",
+   "title": "Polygenicity",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "case1",
+   "type": "raw",
+   "file": "science/case1.html",
+   "title": "Case study: schizophrenia",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "case2",
+   "type": "raw",
+   "file": "science/case2.html",
+   "title": "Case study: schizophrenia",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "serve",
+   "type": "raw",
+   "file": "science/serve.html",
+   "title": "Who do we serve?",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "biobanks",
+   "type": "raw",
+   "file": "science/biobanks.html",
+   "title": "Second major component: biobanks",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "biobankmap",
+   "type": "raw",
+   "file": "science/biobankmap.html",
+   "title": "The second piece is biobank access",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "variants",
+   "type": "raw",
+   "file": "science/variants.html",
+   "title": "Genetic variation: changes to base pairs",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "variants2",
+   "type": "raw",
+   "file": "science/variants2.html",
+   "title": "Variants across the human genome",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "variants3",
+   "type": "raw",
+   "file": "science/variants3.html",
+   "title": "Variants across the human genome",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "predictors",
+   "type": "raw",
+   "file": "science/predictors.html",
+   "title": "PGT-P: our current genetic predictors",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "riskreduction",
+   "type": "raw",
+   "file": "science/riskreduction.html",
+   "title": "Risk reductions for common diseases",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "valmethod",
+   "type": "raw",
+   "file": "science/valmethod.html",
+   "title": "How do we know it works?",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "auroc",
+   "type": "raw",
+   "file": "science/auroc.html",
+   "title": "How do we know it works?",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "sibmethod",
+   "type": "raw",
+   "file": "science/sibmethod.html",
+   "title": "Validation: siblings",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "sibresult",
+   "type": "raw",
+   "file": "science/sibresult.html",
+   "title": "Validation: siblings",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "khera",
+   "type": "raw",
+   "file": "science/khera.html",
+   "title": "How do we know it works?",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "paper",
+   "type": "raw",
+   "file": "science/paper.html",
+   "title": "ImputePGT-A",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputea",
+   "type": "raw",
+   "file": "science/imputea.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputeb",
+   "type": "raw",
+   "file": "science/imputeb.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputec",
+   "type": "raw",
+   "file": "science/imputec.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputed",
+   "type": "raw",
+   "file": "science/imputed.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputee",
+   "type": "raw",
+   "file": "science/imputee.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "imputef",
+   "type": "raw",
+   "file": "science/imputef.html",
+   "title": "Using existing PGT-A data for PGT-P analysis",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "impute",
+   "type": "raw",
+   "file": "science/impute.html",
+   "title": "Impute PGT-A: using existing data for deep genomic insights",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  },
+  {
+   "id": "dominant",
+   "type": "raw",
+   "file": "science/dominant.html",
+   "title": "Why dominant disorders matter",
+   "based_on": "Intro deck (live artifact)",
+   "status": "Pending"
+  }
+ ]
+}

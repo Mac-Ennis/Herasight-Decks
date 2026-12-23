@@ -1,0 +1,126 @@
+/* Herasight clinician deck styles. Source: PER2-183 clinic sales deck, Dec 7 2026.
+   Slide canvas 1920 x 1080. Fonts: EB Garamond (headlines), Google Sans Flex (body). */
+body { font-family: 'Google Sans Flex', Arial, sans-serif; color: #202B38; }
+section { background: #FBFCFD; color: #202B38; padding: 112px 128px 160px; display: flex; flex-direction: column; gap: 40px; box-sizing: border-box; }
+section.dark { background: #202B38; color: #E6EAEB; }
+section.paper { background: #F5F8F9; }
+
+.head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 3px solid #202B38; padding: 0 0 20px; }
+.headtext { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font-size: 24px; letter-spacing: 3px; text-transform: uppercase; color: #566475; }
+.dark .eyebrow { color: #B8D1ED; }
+.logo { width: 236px; height: 44px; object-fit: contain; }
+
+h1 { font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 120px; line-height: 1.02; }
+h2 { font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 72px; line-height: 1.05; }
+h3 { font-size: 32px; font-weight: 600; line-height: 1.25; }
+p { font-size: 28px; line-height: 1.4; }
+.lead { font-size: 40px; line-height: 1.3; }
+.dark .lead { color: #B8D1ED; }
+.muted { color: #566475; }
+.small { font-size: 24px; line-height: 1.4; }
+.serif { font-family: 'EB Garamond', Georgia, serif; }
+.big { font-family: 'EB Garamond', Georgia, serif; font-size: 120px; line-height: 1; }
+.accent { color: #3F6FA8; }
+
+.foot { position: absolute; left: 128px; bottom: 64px; width: 1664px; display: flex; justify-content: space-between; }
+.foot p { font-size: 24px; color: #566475; }
+.dark .foot p { color: #BDC6D3; }
+
+/* cards */
+.row { display: flex; gap: 40px; }
+.card { flex: 1; display: flex; flex-direction: column; gap: 18px; background: #F5F8F9; padding: 44px; border-top: 3px solid #3F6FA8; }
+.card .name { font-family: 'EB Garamond', Georgia, serif; font-size: 72px; line-height: 1; }
+.card .price { font-size: 28px; color: #3F6FA8; font-weight: 600; } /* card subtitle; the name is historical, never put prices here */
+.ticks { display: flex; flex-direction: column; gap: 0; }
+.tick { font-size: 28px; line-height: 1.35; padding: 14px 0; border-top: 1px solid #C9D0D4; }
+
+/* comparison: Herasight vs others */
+.vs { display: flex; gap: 0; }
+.vscol { flex: 1; display: flex; flex-direction: column; gap: 12px; padding: 40px 48px; }
+.vscol.us { background: #202B38; color: #E6EAEB; }
+.vscol.us .eyebrow { color: #B8D1ED; }
+.vscol.them { background: #E6EAEB; }
+.vscol .big { font-size: 140px; }
+
+/* steps */
+.steps { display: flex; flex-direction: column; }
+.step { display: flex; gap: 40px; align-items: flex-start; padding: 12px 0; border-top: 1px solid #C9D0D4; }
+.step .num { width: 56px; font-family: 'EB Garamond', Georgia, serif; font-size: 56px; line-height: 1; color: #3F6FA8; }
+.step .what { width: 360px; display: flex; flex-direction: column; gap: 4px; }
+.step .who { font-size: 24px; color: #566475; }
+.step .detail { flex: 1; font-size: 28px; line-height: 1.4; }
+.note { background: #EAF1FA; padding: 20px 28px; font-size: 26px; line-height: 1.4; }
+
+/* stats */
+.stat { display: flex; flex-direction: column; gap: 8px; }
+.stat .big { color: #202B38; }
+
+/* close */
+.qrtile { width: 300px; height: 300px; background: #FBFCFD; padding: 16px; box-sizing: border-box; }
+.qrtile img { width: 268px; height: 268px; object-fit: contain; }
+.contact { display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-top: 1px solid #566475; }
+.contact .k { font-size: 24px; color: #B8D1ED; }
+.contact .v { font-size: 30px; color: #E6EAEB; }
+.legal { position: absolute; left: 128px; bottom: 64px; width: 1664px; font-size: 24px; line-height: 1.4; color: #BDC6D3; }
+
+/* additions for this deck (palette colours only) */
+.strip { display: flex; gap: 40px; }
+.stripitem { flex: 1; font-size: 26px; line-height: 1.35; padding: 14px 0 0; border-top: 3px solid #3F6FA8; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 40px; }
+.person { display: flex; gap: 24px; align-items: flex-start; }
+.person img { width: 136px; height: 136px; object-fit: cover; flex: none; }
+.ptext { display: flex; flex-direction: column; gap: 4px; }
+.pname { font-size: 28px; font-weight: 600; line-height: 1.25; }
+.prole { font-size: 24px; line-height: 1.3; color: #3F6FA8; }
+.pbio { font-size: 24px; line-height: 1.35; color: #566475; }
+.cmp { width: 1664px; border-collapse: collapse; }
+.cmp th { font-size: 24px; letter-spacing: 3px; text-transform: uppercase; font-weight: 400; color: #566475; text-align: left; padding: 16px 28px; }
+.cmp th.us { background: #202B38; color: #B8D1ED; }
+.cmp td { font-size: 28px; line-height: 1.3; text-align: left; padding: 12px 28px; border-top: 1px solid #C9D0D4; }
+.cmp td.us { background: #202B38; color: #E6EAEB; border-top: 1px solid #3B4A5C; font-weight: 600; }
+.cmp td.them { background: #E6EAEB; }
+.pgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 40px; }
+.pcat { display: flex; flex-direction: column; gap: 12px; border-top: 3px solid #3F6FA8; padding: 18px 0 0; }
+.pcat .plist { font-size: 26px; line-height: 1.4; }
+.check { flex: 1; background: #202B38; color: #E6EAEB; padding: 48px 32px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; text-align: center; }
+.checklabel { font-size: 30px; line-height: 1.3; }
+
+/* rebuild from the original deck, Dec 18 2026 (palette colours and tints only) */
+.titlecard { display: flex; flex-direction: column; gap: 28px; width: 1500px; }
+.lcol { display: flex; flex-direction: column; gap: 24px; justify-content: center; flex: none; height: 676px; }
+.cap { font-size: 24px; line-height: 1.35; color: #566475; }
+.sub { font-size: 28px; line-height: 1.35; color: #566475; }
+.qa { display: flex; flex-direction: column; gap: 6px; padding: 16px 0 0; border-top: 1px solid #C9D0D4; }
+.qa h3 { font-size: 28px; color: #3F6FA8; }
+.qa p { line-height: 1.35; }
+.hrow { display: flex; align-items: baseline; gap: 24px; padding: 14px 0; border-top: 1px solid #C9D0D4; }
+.cmp.dense th { padding: 10px 22px; }
+.cmp.dense td { font-size: 24px; padding: 7px 22px; }
+.cmp .sub { font-size: 24px; letter-spacing: 3px; text-transform: uppercase; color: #566475; padding: 16px 22px 8px; border-top: 3px solid #202B38; }
+.list { border-collapse: collapse; }
+.list th { font-size: 24px; font-weight: 600; text-align: right; padding: 0 0 10px; }
+.list td { font-size: 26px; line-height: 1.3; padding: 9px 0; border-top: 1px solid #C9D0D4; text-align: left; }
+.list td + td { text-align: right; }
+.auroc { border-collapse: collapse; }
+.auroc th { font-size: 24px; font-weight: 600; text-align: left; padding: 8px 16px; background: #202B38; color: #FBFCFD; }
+.auroc td { font-size: 24px; text-align: left; padding: 3px 16px; border-top: 1px solid #C9D0D4; background: #FBFCFD; }
+.kdcol { display: flex; flex-direction: column; gap: 14px; flex: none; }
+.kd { background: #EAF1FA; padding: 16px 24px; display: flex; flex-direction: column; gap: 2px; border-left: 3px solid #3F6FA8; }
+.kd h3 { font-size: 26px; }
+.kd p { font-size: 24px; color: #566475; }
+.statrows { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.statrow { display: flex; align-items: center; gap: 72px; padding: 26px 0; border-top: 1px solid #C9D0D4; }
+.statrow .big { width: 560px; text-align: right; flex: none; }
+.statrow p { font-size: 38px; line-height: 1.25; }
+.statrow .big { font-size: 120px; line-height: 1; }
+.cmp.bigt th { font-size: 26px; padding: 20px 36px; }
+.cmp.bigt td { font-size: 38px; padding: 30px 36px; }
+.dcard { padding: 28px 36px; gap: 12px; }
+.dicon { height: 150px; display: flex; align-items: center; justify-content: center; }
+.pill { font-size: 24px; letter-spacing: 2px; text-transform: uppercase; background: #DDE9F7; color: #202B38; padding: 8px 24px; border-radius: 24px; align-self: flex-start; }
+.ucard { background: #FBFCFD; border: 1px solid #C9D0D4; border-top: 3px solid #3F6FA8; padding: 36px 44px; }
+.mcard { padding: 40px 48px; gap: 14px; }
+.mcard .pill { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.dots { display: flex; flex-direction: column; margin: 8px 0 0; padding: 16px 0 0 32px; border-top: 1px solid #C9D0D4; }
+.dots li { font-size: 27px; line-height: 1.35; padding: 7px 0 7px 8px; }

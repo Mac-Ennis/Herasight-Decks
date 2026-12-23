@@ -1,0 +1,360 @@
+{
+ "clinic-overview": {
+  "when": "First meeting with a clinic, 15 minutes. The three tests, the main proof points, how to start.",
+  "title": "Herasight for clinics: PGT-A, PGT-M and NeuroRisk",
+  "footer": "Herasight for clinics",
+  "about": "Short overview of Herasight's three embryo tests for IVF clinics",
+  "audience": "REI physicians, embryologists and clinic managers",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "PGT-A, PGT-M and NeuroRisk, *from one biopsy*",
+    "lead": "What we test, what makes it different and how to get started.",
+    "chips": [
+     "PGT-A",
+     "PGT-M",
+     "NeuroRisk"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Open with the one-line promise: three tests from one biopsy. This is the short version, about fifteen minutes, and we can go deeper on any test at the end."
+   },
+   {
+    "use": "offer"
+   },
+   {
+    "use": "pgtm/setup"
+   },
+   {
+    "use": "pgtm/nofamily"
+   },
+   {
+    "use": "pgta/pgtaincluded"
+   },
+   {
+    "use": "pgta/pgta"
+   },
+   {
+    "use": "pgta/pgtalater"
+   },
+   {
+    "use": "neurorisk/nrwhat"
+   },
+   {
+    "use": "onboarding/onboard"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "clinic-full": {
+  "when": "Full clinic presentation, 30 to 40 minutes. Every approved PGT-M, PGT-A, NeuroRisk and onboarding slide.",
+  "title": "Herasight PGT-A, PGT-M and NeuroRisk clinic deck",
+  "footer": "Herasight for clinics",
+  "about": "Full clinic deck covering PGT-M, PGT-A, NeuroRisk and onboarding",
+  "audience": "REI physicians, embryologists and clinic managers",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "PGT-A, PGT-M and NeuroRisk, *from one biopsy*",
+    "lead": "What we test, how a case runs and how to get started.",
+    "chips": [
+     "PGT-A",
+     "PGT-M",
+     "NeuroRisk"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Open with the one-line promise: three tests from one biopsy. Then say what the session covers: PGT-M, PGT-A, NeuroRisk, and how a clinic gets set up."
+   },
+   {
+    "use": "offer"
+   },
+   {
+    "use": "pgtm"
+   },
+   {
+    "use": "pgta"
+   },
+   {
+    "use": "neurorisk"
+   },
+   {
+    "use": "onboarding"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "pgt-m": {
+  "when": "A clinic or genetic counselor asking only about PGT-M.",
+  "title": "Herasight PGT-M",
+  "footer": "Herasight PGT-M",
+  "about": "PGT-M without a setup phase: how it works, how a case runs, accuracy and limits",
+  "audience": "REI physicians and genetic counselors",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "Monogenic testing, *without the wait*",
+    "lead": "No traditional setup phase. Patients can start their cycle at case acceptance.",
+    "chips": [
+     "PGT-M"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Open with the problem every clinic knows: PGT-M usually means weeks of test setup before the patient can start. Say that we remove that step, and that the next few slides show how."
+   },
+   {
+    "use": "pgtm",
+    "skip": [
+     "pgtm"
+    ]
+   },
+   {
+    "use": "onboarding/onboard"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "pgt-a": {
+  "when": "A clinic comparing PGT-A labs.",
+  "title": "Herasight PGT-A",
+  "footer": "Herasight PGT-A",
+  "about": "PGT-A on 2x whole-genome sequencing: what is included, what it detects, what it unlocks",
+  "audience": "REI physicians and embryologists",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "More than *counting chromosomes*",
+    "lead": "PGT-A on 2x whole-genome sequencing.",
+    "chips": [
+     "PGT-A"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Open by saying standard NGS-based PGT-A reads under 1% of the genome, and that we read all of it at 2x. The rest of the deck is what that makes possible."
+   },
+   {
+    "use": "pgta",
+    "skip": [
+     "pgtaintro"
+    ]
+   },
+   {
+    "use": "onboarding/onboard"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "neurorisk": {
+  "when": "A clinic or patient-facing team asking about autism and neurodevelopmental screening.",
+  "title": "Herasight NeuroRisk",
+  "footer": "Herasight NeuroRisk",
+  "about": "NeuroRisk: embryo screening for risk of neurodevelopmental disorders",
+  "audience": "REI physicians and genetic counselors",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "Embryo screening for *autism risk*",
+    "lead": "NeuroRisk looks for rare variants with large effects.",
+    "chips": [
+     "NeuroRisk"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Open with the question patients already ask: can you test for autism? Say that NeuroRisk is our answer at the embryo stage, and be clear from the start that it is a risk score and not a diagnosis."
+   },
+   {
+    "use": "neurorisk"
+   },
+   {
+    "use": "onboarding/onboard"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "intro": {
+  "when": "Company introduction, 45 to 60 minutes: who we are, every test, how we work with a clinic.",
+  "title": "Herasight: an introduction to advanced genetic testing",
+  "footer": "Herasight",
+  "about": "Company introduction: team, lab, every test and how we work with clinics",
+  "audience": "REI physicians, embryologists and clinic staff",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Herasight",
+    "title": "An introduction to *advanced genetic testing*",
+    "lead": "Who we are, what we test and how we work with your clinic.",
+    "chips": [
+     "Carrier screening",
+     "PGT-A",
+     "PGT-M",
+     "PGT-P",
+     "NeuroRisk"
+    ],
+    "clinic": "{clinic}",
+    "notes": "Introduce Herasight and set up the session. We will cover who we are, each of our tests, and what working with us looks like for your team and your patients."
+   },
+   {
+    "type": "agenda",
+    "title": "What we will cover",
+    "items": [
+     {
+      "t": "Who we are",
+      "d": "The science team, the lab team and our lab"
+     },
+     {
+      "t": "Carrier screening",
+      "d": "Parental whole-genome sequencing and what it unlocks"
+     },
+     {
+      "t": "Embryo testing",
+      "d": "PGT-A, PGT-M, PGT-P and NeuroRisk"
+     },
+     {
+      "t": "Working with us",
+      "d": "The patient journey and getting your clinic set up"
+     }
+    ],
+    "notes": "Walk the agenda in one breath. Four parts: the people and the lab, carrier screening, the embryo tests, and how we work with a clinic day to day. Invite questions as we go."
+   },
+   {
+    "use": "team"
+   },
+   {
+    "use": "carrier"
+   },
+   {
+    "use": "pgta"
+   },
+   {
+    "use": "pgtm"
+   },
+   {
+    "use": "pgtp"
+   },
+   {
+    "use": "neurorisk"
+   },
+   {
+    "use": "working"
+   },
+   {
+    "use": "onboarding",
+    "skip": [
+     "onboardintro"
+    ]
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "onboarding": {
+  "when": "Kickoff with a clinic that has said yes: the patient journey, who does what, the five setup steps.",
+  "title": "Getting started with Herasight",
+  "footer": "Working with Herasight",
+  "about": "Onboarding deck for a new clinic",
+  "audience": "Clinic managers, nurses and the embryology team",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "Onboarding",
+    "title": "Getting started *with Herasight*",
+    "lead": "Onboarding, kits and your first case.",
+    "chips": [],
+    "clinic": "{clinic}",
+    "notes": "Welcome the team and say what this session is for: by the end, everyone knows what the patient goes through, what we handle, and the five steps to the first case."
+   },
+   {
+    "use": "working",
+    "skip": [
+     "workintro"
+    ]
+   },
+   {
+    "use": "pgtm/steps"
+   },
+   {
+    "use": "onboarding/onboard"
+   },
+   {
+    "use": "close"
+   }
+  ]
+ },
+ "blank": {
+  "when": "Anything else. A skeleton to rewrite: cover, agenda, one section, one content slide, close.",
+  "title": "Herasight deck",
+  "footer": "Herasight",
+  "about": "New Herasight deck",
+  "audience": "Clinicians",
+  "slides": [
+   {
+    "type": "cover",
+    "eyebrow": "For IVF clinics",
+    "title": "Deck title with *one phrase in italics*",
+    "lead": "One sentence that says what the audience will get.",
+    "chips": [],
+    "clinic": "{clinic}",
+    "notes": "Say who you are and what the next few minutes cover."
+   },
+   {
+    "type": "agenda",
+    "title": "What we will cover",
+    "items": [
+     {
+      "t": "First topic",
+      "d": "What the audience learns"
+     },
+     {
+      "t": "Second topic",
+      "d": "What the audience learns"
+     },
+     {
+      "t": "Next steps",
+      "d": "What we ask of them"
+     }
+    ],
+    "notes": "Walk the agenda in one breath and invite questions as we go."
+   },
+   {
+    "type": "section",
+    "label": "Topic",
+    "title": "A short section title",
+    "lead": "One line on what this part covers.",
+    "notes": "Say why this part matters to this audience before going into the detail."
+   },
+   {
+    "type": "cards",
+    "title": "A title that names the topic",
+    "cards": [
+     {
+      "h": "First point",
+      "body": "One plain sentence."
+     },
+     {
+      "h": "Second point",
+      "body": "One plain sentence."
+     },
+     {
+      "h": "Third point",
+      "body": "One plain sentence."
+     }
+    ],
+    "notes": "Write what the presenter says here, in full sentences, including the detail that did not fit on the slide."
+   },
+   {
+    "use": "close"
+   }
+  ]
+ }
+}

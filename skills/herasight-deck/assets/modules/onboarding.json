@@ -1,0 +1,51 @@
+{
+ "title": "Getting a clinic set up: five steps",
+ "label": "Onboarding",
+ "slides": [
+  {
+   "id": "onboardintro",
+   "type": "section",
+   "label": "Onboarding",
+   "footer": "Working with Herasight",
+   "eyebrow": "Working with Herasight",
+   "title": "Getting started",
+   "lead": "Onboarding, kits and your first case.",
+   "notes": "That covers the tests. Now the practical part: how a clinic gets set up with us, from the first call to the first case.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "onboard",
+   "type": "cards",
+   "eyebrow": "Onboarding",
+   "title": "Getting your clinic set up",
+   "numbered": true,
+   "cards": [
+    {
+     "h": "Meet",
+     "body": "Book a call for\npricing and setup."
+    },
+    {
+     "h": "Onboard",
+     "body": "Send the onboarding sheet to client@herasight.com"
+    },
+    {
+     "h": "Kickoff",
+     "body": "Go over processes with your lab team."
+    },
+    {
+     "h": "Kits",
+     "body": "Order biopsy kits from lab@herasight.com"
+    },
+    {
+     "h": "Dry run",
+     "body": "Optional, 4+ weeks\nbefore your first sample."
+    }
+   ],
+   "note": "First PGT-M case goes to gc@herasight.com.",
+   "notes": "Getting started takes five steps. Book a call to get pricing and set up your clinic. The clinic fills in the Herasight Clinic Onboarding Sheet and sends it to client@herasight.com. We then kick off an onboarding call with the lab team to go over processes. They order biopsy collection kits from lab@herasight.com. A dry-run shipment at least 4 weeks before the first clinical sample is optional but recommended. After that, the first PGT-M case goes to gc@herasight.com.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}

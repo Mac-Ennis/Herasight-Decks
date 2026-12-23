@@ -1,0 +1,44 @@
+{
+ "title": "The three clinic tests on one slide",
+ "label": "What we offer",
+ "slides": [
+  {
+   "id": "offer",
+   "type": "cards",
+   "eyebrow": "What we offer",
+   "title": "Three tests, one biopsy",
+   "cards": [
+    {
+     "name": "PGT-A",
+     "h": "More than counting chromosomes",
+     "ticks": [
+      "2x whole-genome sequencing",
+      "PGT-SR and top-8 microdeletion panel included",
+      "Results in 2 to 3 weeks"
+     ]
+    },
+    {
+     "name": "PGT-M",
+     "h": "Monogenic testing, without the wait",
+     "ticks": [
+      "No traditional setup phase needed",
+      "Never need discarded embryos",
+      "PGT-A, PGT-SR and NeuroRisk included"
+     ]
+    },
+    {
+     "name": "NeuroRisk",
+     "h": "Embryo screening for autism risk",
+     "ticks": [
+      "Rare variants with large effects",
+      "Included in every PGT-M case",
+      "Add after PGT-A, no rebiopsy"
+     ]
+    }
+   ],
+   "notes": "Three tests from one biopsy. PGT-A runs on 2x whole-genome sequencing, ~400x more sequencing data than standard PGT-A, with PGT-SR and a top-8 microdeletion panel included. Results usually come back in 2 to 3 weeks. PGT-M needs no traditional setup phase and never needs discarded embryos. Patients can start their cycle at case acceptance, and every PGT-M case includes PGT-A, PGT-SR and NeuroRisk. NeuroRisk screens embryos for risk of neurodevelopmental disorders, such as autism, by looking for rare variants with large effects. It is included in every PGT-M case, and PGT-A patients can add it later with no rebiopsy. If pricing comes up, offer to send a quote after the call.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}

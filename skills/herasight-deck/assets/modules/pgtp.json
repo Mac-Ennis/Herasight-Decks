@@ -1,0 +1,73 @@
+{
+ "title": "PGT-P: what it is and how ours compares",
+ "label": "PGT-P",
+ "slides": [
+  {
+   "id": "pgtpoffer",
+   "type": "section",
+   "label": "PGT-P",
+   "title": "Polygenic risk, *from data you already have*",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "lead": "Uses existing PGT-A data. No rebiopsy and no change of provider.",
+   "notes": "PGT-P estimates each embryo's risk of common diseases that have no single causative gene. Ours runs on PGT-A data the patient already has, so there is no rebiopsy and no change of provider.",
+   "status": "Approved"
+  },
+  {
+   "id": "pgtpvs",
+   "type": "table",
+   "title": "How our PGT-P compares",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "status": "Pending",
+   "columns": [
+    "",
+    "Herasight",
+    "Others"
+   ],
+   "rows": [
+    [
+     "Workflow",
+     "Uses existing PGT-A data",
+     "Requires rebiopsy"
+    ],
+    [
+     "Parental whole-genome sequencing",
+     "Integrated",
+     "No"
+    ],
+    [
+     "Family history",
+     "Built into the model",
+     "Not used"
+    ],
+    [
+     "Ancestry",
+     "Works across ancestries",
+     "Limited"
+    ],
+    [
+     "Model updates",
+     "Continuous",
+     "Fixed"
+    ],
+    [
+     "Genetic counseling",
+     "Extensive, with access to scientists",
+     "Limited"
+    ],
+    [
+     "IRB-governed registry",
+     "Yes (COREP, US-based)",
+     "No"
+    ]
+   ],
+   "note": "21 diseases today, with more being added.",
+   "pending": [
+    {
+     "claim": "PGT-P comparison table, including every entry in the 'Others' column, and '21 diseases'",
+     "signoff": "Mat"
+    }
+   ],
+   "notes": "Why our PGT-P is different. It uses existing PGT-A data, so there is no rebiopsy and no change of provider, and it works prospectively and retrospectively for any patient. It integrates whole-genome sequencing of both parents and the family history, which substantially improves the risk modeling. It works for non-European and mixed-ancestry couples. Our models improve continuously, our genetic counseling is extensive and includes access to our scientists, and patients join an IRB-governed registry, COREP, based in the US. We currently predict 21 diseases, with more to come."
+  }
+ ]
+}

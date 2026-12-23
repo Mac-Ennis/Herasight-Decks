@@ -1,0 +1,119 @@
+{
+ "title": "Herasight deck system v2: showcase",
+ "footer": "Herasight for clinics",
+ "about": "Showcase of the Herasight deck system v2: every layout, built from approved content",
+ "audience": "REI physicians, embryologists and clinic managers",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "PGT-A, PGT-M and NeuroRisk, *from one biopsy*",
+   "lead": "What we test, how a case runs and how to get started.",
+   "chips": [
+    "PGT-A",
+    "PGT-M",
+    "NeuroRisk"
+   ],
+   "clinic": "Example Fertility",
+   "notes": "Open with the one-line promise: three tests from one biopsy. Then say what the session covers: who we are, PGT-M, PGT-A, NeuroRisk, and how a clinic gets set up."
+  },
+  {
+   "type": "agenda",
+   "title": "What we will cover",
+   "items": [
+    {
+     "t": "Who we are",
+     "d": "The science team, the lab team and our lab"
+    },
+    {
+     "t": "PGT-M",
+     "d": "No setup phase, how a case runs, accuracy and limits"
+    },
+    {
+     "t": "PGT-A",
+     "d": "What is included, what it detects, what it unlocks"
+    },
+    {
+     "t": "NeuroRisk",
+     "d": "What it is, the evidence, how it runs"
+    },
+    {
+     "t": "Working with us",
+     "d": "The patient journey and getting your clinic set up"
+    }
+   ],
+   "notes": "Walk the agenda in one breath. Five parts: the people and the lab, then the three tests, then how we work with a clinic day to day. Invite questions as we go."
+  },
+  {
+   "use": "team"
+  },
+  {
+   "use": "offer"
+  },
+  {
+   "type": "statement",
+   "eyebrow": "The short version",
+   "text": "One biopsy, and tests can be added later *without a rebiopsy*.",
+   "sub": "We keep embryo data for at least 2 years.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)",
+   "notes": "Pause on this slide. It is the one idea to leave the room with: we are required to keep embryo data for at least 2 years, so a clinic can add PGT-M, de novo screening, NeuroRisk or PGT-P later without the need to rebiopsy."
+  },
+  {
+   "use": "pgtm"
+  },
+  {
+   "use": "pgta"
+  },
+  {
+   "type": "stats",
+   "title": "PGT-A on the whole genome",
+   "eyebrow": "Herasight PGT-A",
+   "stats": [
+    {
+     "big": "2x",
+     "label": "whole-genome sequencing on every embryo"
+    },
+    {
+     "big": "~400x",
+     "label": "more sequencing data than standard PGT-A"
+    },
+    {
+     "big": "4 Mb",
+     "label": "segmental resolution, vs. about 10 Mb in standard PGT-A"
+    }
+   ],
+   "note": "Results usually come back in 2 to 3 weeks.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)",
+   "notes": "Three numbers sum up the PGT-A platform. We run 2x whole-genome sequencing, which is about 400 times more sequencing data than standard PGT-A, and we call segmental changes down to 4 Mb against about 10 Mb for standard PGT-A. Results usually come back in 2 to 3 weeks."
+  },
+  {
+   "use": "neurorisk"
+  },
+  {
+   "use": "science",
+   "only": [
+    "brca",
+    "case2"
+   ]
+  },
+  {
+   "use": "pgtp",
+   "only": [
+    "pgtpvs"
+   ]
+  },
+  {
+   "use": "working"
+  },
+  {
+   "use": "onboarding",
+   "skip": [
+    "onboardintro"
+   ]
+  },
+  {
+   "use": "close"
+  }
+ ]
+}

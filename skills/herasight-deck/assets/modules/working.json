@@ -1,0 +1,90 @@
+{
+ "title": "Working with Herasight: the patient journey and what we handle",
+ "label": "Working with Herasight",
+ "slides": [
+  {
+   "id": "workintro",
+   "type": "section",
+   "label": "Working with us",
+   "eyebrow": "Working with Herasight",
+   "footer": "Working with Herasight",
+   "title": "What to expect when *working with us*",
+   "lead": "The patient journey, and what we take off your team.",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "notes": "This part is practical: what the patient goes through from the first conversation to transfer, and which parts of the work we handle for the clinic.",
+   "status": "Approved"
+  },
+  {
+   "id": "journey",
+   "type": "timeline",
+   "title": "The patient journey",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "items": [
+    {
+     "when": "Step 1",
+     "h": "Pre-test counseling",
+     "text": "A genetic counselor explains the testing. We send at-home DNA kits."
+    },
+    {
+     "when": "Step 2",
+     "h": "Carrier screening",
+     "text": "Whole genome sequencing of both parents."
+    },
+    {
+     "when": "Step 3",
+     "h": "Embryo testing",
+     "text": "5 to 10 trophectoderm cells come to our lab."
+    },
+    {
+     "when": "Step 4",
+     "h": "Results",
+     "text": "Our genetic counselor walks the patient through them."
+    },
+    {
+     "when": "Step 5",
+     "h": "De novo screening",
+     "text": "Deep analysis of the embryo chosen for transfer."
+    }
+   ],
+   "note": "Counseling notes can be shared with clinicians on request, with patient consent.",
+   "notes": "The patient journey has five steps before embryo transfer. One: a genetic counselor explains our testing and answers questions, and we send the patient at-home DNA collection kits. Two: once the parents' samples arrive, we run whole-genome sequencing for carrier screening that covers 2,794 genes. Three: after embryos are created, 5 to 10 cells from the trophectoderm come to our lab for PGT-A, PGT-M and PGT-P. Four: our genetic counselor delivers the results, helps the patient interpret them, answers questions and gives access to our results portal. With patient consent, counseling notes can be shared with clinicians. Five: once the patient and clinician choose which embryo to transfer, we run a deep analysis of that embryo for de novo mutations. Then comes embryo transfer.",
+   "status": "Approved"
+  },
+  {
+   "id": "experience",
+   "type": "cards",
+   "title": "What we handle for your team",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "bg": "paper",
+   "cards": [
+    {
+     "icon": "Chat",
+     "h": "Genetic counseling",
+     "body": "Before and after testing, by our own counselors."
+    },
+    {
+     "icon": "Users",
+     "h": "Patient consults",
+     "body": "We explain the services so your staff don't have to."
+    },
+    {
+     "icon": "PaperPlane",
+     "h": "Consent and logistics",
+     "body": "Consent, sample collection and shipping."
+    },
+    {
+     "icon": "Check",
+     "h": "Flexible billing",
+     "body": "We can bill the clinic or the patient."
+    },
+    {
+     "icon": "Clock",
+     "h": "Support",
+     "body": "By chat, text, phone or email."
+    }
+   ],
+   "notes": "We take as much work as possible off your team. Our genetic counselors handle counseling before and after testing. We run consults that explain our services to patients. We manage consent, sample collection and logistics. Billing is flexible: we can bill the clinic or the patient directly. Patients and staff can reach support by chat, text, phone or email.",
+   "status": "Approved"
+  }
+ ]
+}

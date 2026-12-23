@@ -1,0 +1,116 @@
+{
+ "title": "PGT-A: what is included, what it detects, what it unlocks later",
+ "label": "PGT-A",
+ "slides": [
+  {
+   "id": "pgtaintro",
+   "type": "section",
+   "label": "PGT-A",
+   "title": "More than *counting chromosomes*",
+   "lead": "2x whole-genome sequencing. ~400x more sequencing data than standard PGT-A.",
+   "foot": "Standard NGS-based PGT-A reads under 1% of the genome.",
+   "notes": "Now PGT-A. Standard NGS-based PGT-A reads under 1% of the genome. We run 2x whole-genome sequencing, ~400x more sequencing data than standard PGT-A. Reading the whole genome allows us to see changes that might be missed by technologies that read less of the genome. The next three slides cover what's included at no extra cost, what it detects, and what it opens up later.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "pgtaincluded",
+   "type": "checks",
+   "title": "Included at no extra cost",
+   "items": [
+    {
+     "label": "PGT-SR",
+     "sub": "Built into the 2x platform"
+    },
+    {
+     "label": "Top-8 microdeletion panel",
+     "sub": "Eight common microdeletion/duplication disorders*"
+    },
+    {
+     "label": "Triploidy detection",
+     "sub": "On every embryo"
+    }
+   ],
+   "callout": {
+    "label": "Turnaround",
+    "text": "Results usually come back in 2 to 3 weeks."
+   },
+   "foot": "*1p36, Wolf-Hirschhorn, Cri-du-chat, Williams-Beuren, Prader-Willi/Angelman, Miller-Dieker, Smith-Magenis, 22q11.2 deletion/DiGeorge.",
+   "notes": "All of this comes with every PGT-A embryo at no extra cost. PGT-SR is built into the 2x platform, so there is no separate work-up. The top-8 microdeletion panel is included, where other labs leave it out or charge for it. Comprehensive triploidy detection is included too. Results usually come back in 2 to 3 weeks.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "pgta",
+   "type": "tones",
+   "title": "What it detects",
+   "panels": [
+    {
+     "eyebrow": "Whole chromosomes",
+     "big": "2x WGS",
+     "cap": "Every chromosome, whole genome",
+     "lines": [
+      "Whole-chromosome aneuploidies",
+      "Comprehensive triploidy detection",
+      "Mosaicism, as a percentage\nor in tiers"
+     ]
+    },
+    {
+     "eyebrow": "Segmental changes",
+     "big": "4 Mb",
+     "cap": "vs. about 10 Mb in standard PGT-A",
+     "lines": [
+      "Segmental aneuploidies",
+      "De novo CNVs"
+     ]
+    },
+    {
+     "eyebrow": "Microdeletions",
+     "big": "2 Mb",
+     "cap": "Not offered in standard PGT-A",
+     "lines": [
+      "Top-8 microdeletion/duplication disorders"
+     ]
+    }
+   ],
+   "notes": "We run 2x whole-genome sequencing, ~400x more sequencing data than standard PGT-A. Here is what that lets us call. Whole-chromosome aneuploidies and triploidy. Segmental aneuploidies and de novo CNVs to 4 Mb, against about 10 Mb for standard PGT-A. The eight common microdeletion and duplication disorders to 2 Mb, which standard PGT-A doesn't offer. Mosaicism is reported as a percentage or in tiers.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "pgtalater",
+   "type": "tree",
+   "title": "The starting point for more testing",
+   "root": {
+    "name": "PGT-A",
+    "sub": "One biopsy unlocks more tests"
+   },
+   "leaves": [
+    {
+     "name": "PGT-M",
+     "text": "Inherited single-gene testing",
+     "tag": "No rebiopsy"
+    },
+    {
+     "name": "De novo",
+     "text": "Variants not inherited from either parent†",
+     "tag": "No rebiopsy"
+    },
+    {
+     "name": "NeuroRisk",
+     "text": "Risk of neurodevelopmental disorders, such as autism",
+     "tag": "No rebiopsy"
+    },
+    {
+     "name": "PGT-P",
+     "text": "Polygenic risk scoring for 20+ diseases",
+     "tag": "No rebiopsy"
+    }
+   ],
+   "foot": "† Requires parental DNA.",
+   "notes": "PGT-A is the starting point. We are required to keep embryo data for at least 2 years, so a clinic can add PGT-M, de novo screening, NeuroRisk or PGT-P later without the need to rebiopsy. De novo screening looks for variants not inherited from either parent, and needs parental DNA. NeuroRisk uses parental whole-genome sequencing. PGT-P is polygenic risk scoring for 20+ diseases.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}

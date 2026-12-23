@@ -1,0 +1,12 @@
+{
+ "title": "Book a call: QR, contacts and the legal line",
+ "slides": [
+  {
+   "id": "close",
+   "type": "close",
+   "notes": "Close by asking for the next step: a call to walk through their workflow and a first case. The QR code opens the booking calendar. Leave this slide up during questions.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}

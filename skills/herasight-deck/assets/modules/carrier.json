@@ -1,0 +1,107 @@
+{
+ "title": "Carrier screening and parental whole-genome sequencing",
+ "label": "Carrier screening",
+ "slides": [
+  {
+   "id": "carrierintro",
+   "type": "section",
+   "label": "Carrier screening",
+   "title": "Carrier screening and *parental whole-genome sequencing*",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "lead": "One sequencing run on each parent, used across every test that follows.",
+   "notes": "Carrier screening is where most patients start with us. We sequence the whole genome of each parent once, and that same data supports carrier screening, NeuroRisk and the embryo testing that follows.",
+   "status": "Approved"
+  },
+  {
+   "id": "carriervs",
+   "type": "table",
+   "title": "How our carrier screen compares",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "status": "Pending",
+   "columns": [
+    "",
+    "Herasight",
+    "Others"
+   ],
+   "rows": [
+    [
+     "Sequencing",
+     "30× long-read + 40× short-read",
+     "Targeted short-read"
+    ],
+    [
+     "Recessive genes",
+     "2,794",
+     "200 to 800"
+    ],
+    [
+     "Dominant genes",
+     "ACMG 84 high-impact list",
+     "None"
+    ],
+    [
+     "Couples with a clinical finding",
+     ">10%",
+     "~1%"
+    ],
+    [
+     "Sample collection",
+     "At home",
+     "In clinic"
+    ],
+    [
+     "Findings double confirmed",
+     "Yes",
+     "No"
+    ],
+    [
+     "Results inform PRS reporting",
+     "Yes",
+     "No"
+    ]
+   ],
+   "pending": [
+    {
+     "claim": "Carrier comparison table: gene counts (2,794 vs 2,974 on another slide), >10% vs ~1% findings rate, and the 'Others' column",
+     "signoff": "Mat"
+    }
+   ],
+   "notes": "How Herasight compares with other carrier screening. We sequence each parent with 30x long-read and 40x short-read whole-genome sequencing, where others use targeted short-read panels. Our panel covers 2,794 recessive genes against 200 to 800 for others, and we also report dominant genes from the ACMG 84 high-impact list, which others don't include. As a result, more than 10% of couples get a clinical finding, compared with about 1% elsewhere. Samples are collected at home, findings are double confirmed, and the carrier results feed into how we report PRS."
+  },
+  {
+   "id": "wgsunlocks",
+   "type": "cards",
+   "title": "What parental sequencing unlocks",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "status": "Pending",
+   "cards": [
+    {
+     "icon": "Search",
+     "h": "Carrier screening",
+     "body": "2,794 genes from the same sequencing run. Results can change cycle strategy before retrieval."
+    },
+    {
+     "icon": "Users",
+     "h": "Embryo simulator",
+     "body": "Simulates 500 virtual embryos, so parents can see polygenic risk across a cohort before any embryos exist."
+    },
+    {
+     "icon": "Activity",
+     "h": "NeuroRisk",
+     "body": "Screens highly sensitive genes linked to severe neurodevelopmental disorders, including autism."
+    }
+   ],
+   "note": {
+    "label": "Timing",
+    "text": "Parental sequencing takes 6 to 8 weeks, so start it before retrieval."
+   },
+   "pending": [
+    {
+     "claim": "Parental sequencing takes 6 to 8 weeks; embryo simulator generates 500 virtual embryos",
+     "signoff": "Mat"
+    }
+   ],
+   "notes": "Parental whole-genome sequencing does more than carrier screening. It powers our embryo simulator, which simulates meiosis to generate 500 virtual embryos so prospective parents can understand polygenic risk across a cohort before any embryos exist. It also powers NeuroRisk, which screens constrained genes associated with severe neurodevelopmental disorders, including autism. Carrier screening on 2,794 genes runs from the same sequencing and can change cycle strategy before retrieval. Parental sequencing takes 6 to 8 weeks, so starting it before retrieval gives patients this information while they still have decisions to make."
+  }
+ ]
+}

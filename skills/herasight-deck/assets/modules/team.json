@@ -1,0 +1,140 @@
+{
+ "title": "Who we are: science team, lab team and the lab",
+ "label": "Who we are",
+ "slides": [
+  {
+   "id": "whointro",
+   "type": "section",
+   "label": "Who we are",
+   "eyebrow": "Herasight",
+   "title": "Who we are",
+   "lead": "The people who build the models and run the lab.",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "notes": "Start with the people. The science team builds the polygenic models, and the lab team has built and run accredited sequencing labs before.",
+   "status": "Approved"
+  },
+  {
+   "id": "science",
+   "type": "team",
+   "title": "The science team",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "allow": [
+    "Orchid",
+    "Genomic Prediction",
+    "Nucleus"
+   ],
+   "lead": "Leading scientists in polygenic prediction, with hundreds of publications across Nature and Science.",
+   "people": [
+    {
+     "img": "tobias",
+     "name": "Tobias Wolfram, PhD",
+     "role": "Chief Science Officer",
+     "bio": "Polygenic prediction, statistics and machine learning"
+    },
+    {
+     "img": "alex",
+     "name": "Alex Young, PhD",
+     "role": "Statistical genetics",
+     "bio": "UCLA professor. 3,300+ citations in Nature and Science"
+    },
+    {
+     "img": "spencer",
+     "name": "Spencer Moore, MSc",
+     "role": "Statistical genetics",
+     "bio": "Behavioral genetics and GWAS"
+    },
+    {
+     "img": "jeremy",
+     "name": "Jeremy Li",
+     "role": "Statistical genetics",
+     "bio": "Formerly Genomic Prediction and head of data science at Gencove"
+    },
+    {
+     "img": "mamad",
+     "name": "Mamad Ahangari, PhD",
+     "role": "Statistical genetics",
+     "bio": "Neurodevelopmental disorders and schizophrenia"
+    },
+    {
+     "img": "ivan",
+     "name": "Ivan Davidson, MSc",
+     "role": "Statistical genetics",
+     "bio": "Formerly Thermo Fisher. Statistical analysis"
+    }
+   ],
+   "notes": "Our science team works on polygenic risk prediction full time. Tobias Wolfram, our Chief Science Officer, is an expert in polygenic prediction, statistical analysis and machine learning. Alex Young is a professor at UCLA and one of the top statistical geneticists working today, with more than 3,300 citations in Nature and Science. Spencer Moore works on behavioral genetics and statistical analysis and has run many GWAS. Jeremy Li was previously at Genomic Prediction and was head of data science at Gencove. Mamad Ahangari specializes in neurodevelopmental disorders and schizophrenia. Ivan Davidson came from Thermo Fisher and specializes in statistical analysis. Between them the team has hundreds of publications and has worked in both academia and industry.",
+   "status": "Approved"
+  },
+  {
+   "id": "labteam",
+   "type": "team",
+   "title": "The lab team",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "allow": [
+    "Orchid",
+    "Genomic Prediction",
+    "Nucleus"
+   ],
+   "lead": "Decades running genomics laboratories. CLIA, CAP and California accreditation.",
+   "people": [
+    {
+     "img": "justin",
+     "name": "Justin Schleede, PhD, FACMG",
+     "role": "Lab Director",
+     "bio": "15+ years in clinical genetics. Co-built Orchid Health's lab"
+    },
+    {
+     "img": "jennifer",
+     "name": "Jennifer Swift, MB, MLS, MHA",
+     "role": "Director of Lab Operations",
+     "bio": "20 years leading WGS labs at Duke, the VA and Orchid"
+    },
+    {
+     "img": "katherine",
+     "name": "Katherine Knudsen, PhD",
+     "role": "Principal Scientist",
+     "bio": "Leads assay development and clinical validation"
+    },
+    {
+     "img": "candace",
+     "name": "Candace King, PhD",
+     "role": "Principal Scientist",
+     "bio": "9 years in high-complexity clinical testing"
+    },
+    {
+     "img": "marybeth",
+     "name": "Mary Beth Rossi, BSc",
+     "role": "Sr. Molecular Technologist",
+     "bio": "13 years in molecular diagnostics. CLIA/CAP lab lead"
+    },
+    {
+     "img": "james",
+     "name": "James Schaffernoth, BSc",
+     "role": "Molecular Technologist",
+     "bio": "8+ years in diagnostic labs. NGS and qPCR"
+    }
+   ],
+   "notes": "The lab team has decades of experience running genomics laboratories. Justin Schleede, our Lab Director, has more than 15 years in clinical genetics and co-built Orchid Health's lab with Jennifer. Jennifer Swift, Director of Lab Operations, has led whole-genome sequencing labs for 20 years and built CLIA/CAP programs at Duke, the VA and Orchid. Katherine Knudsen leads assay development and clinical validation. Candace King has 9 years in high-complexity cell and molecular clinical testing. Mary Beth Rossi has 13 years in molecular diagnostics and has led CLIA/CAP labs. James Schaffernoth has 8+ years in diagnostic labs, working on NGS and qPCR. The lab holds CLIA, CAP and State of California accreditation.",
+   "status": "Approved"
+  },
+  {
+   "id": "lab",
+   "type": "image",
+   "title": "Our lab in North Carolina",
+   "img": "lab_staff",
+   "alt": "Herasight lab staff at work in the North Carolina laboratory",
+   "based_on": "Intro deck (Introduction to Advanced Genetic Testing)",
+   "bg": "paper",
+   "label": "On site",
+   "main": "Every step of the lab work happens in our own lab.",
+   "ticks": [
+    "Operational for about 2 years",
+    "CAP, CLIA and CDPH accredited",
+    "Long-read and short-read sequencers",
+    "5 full-time lab staff"
+   ],
+   "notes": "Our lab in North Carolina has been running for about two years. It is CAP, CLIA and CDPH accredited, and every step of the lab work happens on site. We run both long-read and short-read sequencers, and five full-time lab staff work there.",
+   "status": "Approved"
+  }
+ ]
+}

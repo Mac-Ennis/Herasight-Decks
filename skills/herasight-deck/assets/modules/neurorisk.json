@@ -1,0 +1,184 @@
+{
+ "title": "NeuroRisk: what it is, the evidence, how it runs",
+ "label": "NeuroRisk",
+ "slides": [
+  {
+   "id": "nrintro",
+   "type": "section",
+   "label": "NeuroRisk",
+   "title": "How often do your patients ask about autism?",
+   "lead": "Embryo screening for risk of neurodevelopmental disorders, such as autism. Included in every PGT-M case.",
+   "points": [
+    {
+     "eyebrow": "Beyond PGT-P",
+     "text": "PGT-P measures common variants with small effects. NeuroRisk looks for rare variants with large effects. Together they give a fuller picture."
+    },
+    {
+     "eyebrow": "Who it's for",
+     "text": "Patients who ask about autism, intellectual disability or schizophrenia, or have a family history of them. Patients already choosing PGT-P."
+    }
+   ],
+   "notes": "NeuroRisk. Patients ask about autism all the time, and until now there has been little to offer them at the embryo stage. NeuroRisk screens for risk of neurodevelopmental disorders, such as autism. It is included in every PGT-M case, and PGT-A patients can add it later through parental whole-genome sequencing, with no rebiopsy. It goes beyond PGT-P: PGT-P measures thousands of common variants with small effects, while NeuroRisk looks for rare variants with large effects, so together they give a fuller picture. It fits patients who ask about autism, intellectual disability or schizophrenia, families with a history of them, and patients already choosing PGT-P.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "nrwhat",
+   "type": "flow",
+   "title": "One score per embryo",
+   "steps": [
+    {
+     "name": "Scan",
+     "art": "dots",
+     "text": "Every gene is checked for damaging variants, including ~3,100 highly sensitive genes."
+    },
+    {
+     "name": "Weigh",
+     "art": "weights",
+     "text": "Each variant is weighted by how sensitive its gene is."
+    },
+    {
+     "name": "Score",
+     "art": "scale",
+     "text": "Weights are summed into one score, so embryos compare on one number."
+    }
+   ],
+   "foot": "Highly sensitive genes are genes that healthy people rarely carry damage in.",
+   "notes": "Here is what the test does. First, we scan: whole genome sequencing of parents and embryos lets us check every gene for damaging variants, including about 3,100 highly sensitive genes. Highly sensitive genes are genes that healthy people rarely carry damage in. Second, we weigh each variant by how sensitive its gene is, so a hit in a critical gene counts for more. Third, the weights are summed into a single score per embryo, so the clinic and the patient compare embryos on one number. NeuroRisk is not a diagnosis. A higher score does not mean a child will be affected, and a lower score does not rule out autism or other conditions.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "nrimpact",
+   "type": "pairs",
+   "title": "What one variant can mean for a family",
+   "legend": [
+    "Child without the variant",
+    "Child who inherits it"
+   ],
+   "max": 9,
+   "rows": [
+    {
+     "label": "Intellectual disability",
+     "a": "0.9%",
+     "b": "5.0%"
+    },
+    {
+     "label": "Schizophrenia",
+     "a": "0.8%",
+     "b": "2.5%"
+    },
+    {
+     "label": "Autism, boy",
+     "a": "4.7%",
+     "b": "8.2%"
+    },
+    {
+     "label": "Autism, girl",
+     "a": "1.3%",
+     "b": "2.7%"
+    }
+   ],
+   "side": {
+    "eyebrow": "Example family",
+    "lead": "Say the father carries a broken copy of a highly sensitive gene.",
+    "big": "1 in 80",
+    "text": "adults carry a variant like this. The bars show his child's estimated lifetime risk if the child inherits it, and if not."
+   },
+   "foot": "Hypothetical example. Risk increases from All of Us for the most sensitive genes, scaled to population prevalence. Ahangari et al., 2026, preprint; primarily European ancestry. Not a diagnosis.",
+   "notes": "This makes the odds concrete for one family. Say the father carries a broken copy of a highly sensitive gene; about 1 in 80 adults carries a variant like this. A child who inherits it has an estimated lifetime risk of intellectual disability of about 5%, against 0.9% without it. Schizophrenia goes from 0.8% to 2.5%. Autism goes from 4.7% to 8.2% for a boy and from 1.3% to 2.7% for a girl. This is illustrative: it scales the risk increases seen in All of Us for the most sensitive genes to population prevalence, and most carriers have variants in less sensitive genes with smaller effects. Based on population studies of more than 300,000 people, primarily of European ancestry. Ahangari et al., 2026, preprint.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "nrodds",
+   "type": "bars",
+   "title": "One broken gene, higher odds",
+   "base": 1,
+   "max": 2.4,
+   "caption": "Odds of each condition for adults with one broken copy of a highly sensitive gene, vs. adults without (1× = no increase)",
+   "rows": [
+    {
+     "label": "Autism with intellectual disability",
+     "value": 2.3,
+     "display": "2.3×",
+     "highlight": true
+    },
+    {
+     "label": "Intellectual disability",
+     "value": 2.0,
+     "display": "2.0×",
+     "highlight": true
+    },
+    {
+     "label": "Schizophrenia",
+     "value": 1.5,
+     "display": "1.5×"
+    },
+    {
+     "label": "Bipolar disorder",
+     "value": 1.3,
+     "display": "1.3×"
+    },
+    {
+     "label": "Autism without intellectual disability",
+     "value": 1.3,
+     "display": "1.3×"
+    },
+    {
+     "label": "Depression",
+     "value": 1.2,
+     "display": "1.2×"
+    },
+    {
+     "label": "Anxiety",
+     "value": 1.1,
+     "display": "1.1×"
+    },
+    {
+     "label": "ADHD",
+     "value": 1.1,
+     "display": "1.1×"
+    }
+   ],
+   "side": {
+    "navy": true,
+    "big": "31%",
+    "text": "of adults with intellectual disability carry a broken copy of a highly sensitive gene",
+    "note": "compared with 12% of all adults"
+   },
+   "foot": "All of Us adults, 188,189 to 225,299 per condition. Ahangari et al., 2026, preprint. NeuroRisk is not a diagnosis.",
+   "notes": "This is the science behind NeuroRisk. Highly sensitive genes are genes that healthy people rarely carry damage in. In the All of Us cohort, adults who carry one broken copy of one of these genes have higher odds of several conditions: 2.3 times the odds of autism with intellectual disability, 2 times for intellectual disability, 1.5 times for schizophrenia. And 31% of adults with intellectual disability carry such a variant, compared with 12% of all adults. Source: Ahangari et al., 2026, preprint. NeuroRisk is not a diagnosis. A higher score does not mean a child will be affected, and a lower score does not rule out autism or other conditions.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  },
+  {
+   "id": "nrhow",
+   "type": "cards",
+   "title": "From counseling to results",
+   "numbered": true,
+   "cards": [
+    {
+     "h": "Parents",
+     "body": "Pre-test genetic counseling. DNA from both parents, in clinic or with our at-home kits."
+    },
+    {
+     "h": "Biopsy",
+     "body": "5 to 7 trophectoderm cells per embryo. No rebiopsy needed."
+    },
+    {
+     "h": "Sequencing",
+     "body": "Whole genome sequencing of parents and embryos. ~3,100 highly sensitive genes checked."
+    },
+    {
+     "h": "Results",
+     "body": "One score per embryo. A GC walks patients through results and options."
+    }
+   ],
+   "foot": "A higher score does not mean a child will be affected; a lower score does not rule out autism or other conditions.",
+   "notes": "How it runs. A genetic counselor does pre-test counseling, and both parents give DNA in clinic or with our at-home kits. The embryology team takes 5 to 7 trophectoderm cells per embryo, the same biopsy as PGT-A, so no rebiopsy. We run whole genome sequencing of parents and embryos and check every gene, including about 3,100 highly sensitive genes. Every damaging variant is weighted by how sensitive its gene is and summed into one score per embryo. A genetic counselor walks patients through results and options, and printed reports are available at the clinician's request.",
+   "status": "Approved",
+   "based_on": "Clinic deck v1 (PER2-183)"
+  }
+ ]
+}
