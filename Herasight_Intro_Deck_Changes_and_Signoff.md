@@ -144,7 +144,6 @@ Not changed, for Mat to decide:
 
 | Item | Where | Status |
 |---|---|---|
-| Gene count reads 2,794 on some slides and 2,974 on another | journey, carriervs, wgsunlocks, carrierdiff | Pending: confirm the right number |
 | Hyphen ranges ("2-3 weeks", "10-15%", "25-80 years") and en dashes | several | Pending |
 | Body text under 24px | impute, journey | Pending |
 | Date on the cover | cover | Kept as edited |
@@ -159,3 +158,7 @@ Not changed, for Mat to decide:
 | pgtmvalue | Bullet "Test creation fee + per-embryo fee" | Removed |
 
 Pending for Mat: "Not included" for other labs' PGT-SR and microdeletion panel is a reword of "Extra fee"; confirm it is accurate. Speaker notes still say PGT-A extras come "at no extra cost" (approved clinic deck wording).
+
+### Gene count settled (23 December 2026)
+
+Mat confirmed the carrier panel covers 2,794 genes. The carrier differences slide (`carrierdiff`) read 2,974 in the card, the table and the speaker notes; all three now read 2,794. The other slides already said 2,794.

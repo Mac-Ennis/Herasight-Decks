@@ -49,7 +49,7 @@ Every claim on a slide is either Approved (reuse the wording below exactly) or P
 | Claim | Where it lives | Note |
 |---|---|---|
 | Conventional PGT-M setup takes "3 to 10 weeks, typically" | `pgtm/pgtm`, `pgtm/setup` | Mat has also said 4 to 10 weeks. Confirm one figure. |
-| Carrier screening covers 2,794 genes | `carrier`, `working/journey` notes | The intro deck says 2,794 on three slides and 2,974 on one. |
+| Carrier screening covers 2,794 genes | `carrier`, `working/journey` notes | Confirmed by Mat, 23 December 2026. |
 | Carrier comparison: ">10% vs ~1%" findings rate and the whole "Others" column | `carrier/carriervs` | From the intro deck; no source on file. |
 | Parental sequencing takes 6 to 8 weeks; the embryo simulator generates 500 virtual embryos | `carrier/wgsunlocks` | From the intro deck. |
 | PGT-P comparison table and "21 diseases" | `pgtp/pgtpvs` | From the intro deck. |
