@@ -152,12 +152,12 @@ Not changed, for Mat to decide:
 
 | Slide | Before | After |
 |---|---|---|
-| pgta | "Extra fee" in the Others column (PGT-SR, microdel/dup disease panel) | "Not included" |
+| pgta | "Extra fee" in the Others column (PGT-SR, microdel/dup disease panel) | "Add-on" (chosen by Mat, 24 December 2026) |
 | pgtaincluded | "No additional “test optimization fee”. Just best-in-class resolution (>4 Mb)." | "No separate test optimization. Just best-in-class resolution (>4 Mb)." |
 | pgtmvalue | Bullet "Per-embryo pricing" | Removed |
 | pgtmvalue | Bullet "Test creation fee + per-embryo fee" | Removed |
 
-Pending for Mat: "Not included" for other labs' PGT-SR and microdeletion panel is a reword of "Extra fee"; confirm it is accurate. Speaker notes still say PGT-A extras come "at no extra cost" (approved clinic deck wording).
+Speaker notes still say PGT-A extras come "at no extra cost" (approved clinic deck wording).
 
 ### Gene count settled (23 December 2026)
 
